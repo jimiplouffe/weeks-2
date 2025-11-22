@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weeks Food Corp - Wholesale Food Distributor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                950: '#002a4d', // Very Dark Navy - Primary Background
+                900: '#004a87', // Dark Blue - Corporate Primary
+                800: '#0064b7', // Medium Blue - Primary Action
+                700: '#337ab7', // Muted Blue
+                600: '#27a9f5', // Cyan - Accent / Highlight
+                500: '#5bc0de', // Light Cyan
+                400: '#71c4f7', // Generated Light
+                300: '#99d6fa', // Generated Lighter
+                200: '#c2e7fc', // Generated Pale
+                100: '#e6f4fc', // Lightest Tint
+                50: '#f0f9ff',  // Background Tint
+              },
+              gray: {
+                850: '#1f2937',
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['Playfair Display', 'serif'],
+            },
+            boxShadow: {
+              'brand-hard': '4px 4px 0px 0px rgba(0, 42, 77, 0.15)',
+              'brand-hard-sm': '2px 2px 0px 0px rgba(0, 42, 77, 0.15)',
+              'brand-hard-hover': '6px 6px 0px 0px rgba(39, 169, 245, 0.3)',
+              'brand-glow': '0 0 25px rgba(39, 169, 245, 0.4)',
+              'glass': '0 4px 30px rgba(0, 0, 0, 0.05)',
+            },
+            animation: {
+              'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+              'slow-pan': 'panImage 40s linear infinite alternate',
+              'float': 'float 6s ease-in-out infinite',
+              'dash': 'dash 20s linear infinite',
+              'marquee': 'marquee 60s linear infinite',
+              'pulse-glow': 'pulseGlow 3s infinite',
+            },
+            keyframes: {
+              fadeInUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              panImage: {
+                '0%': { transform: 'scale(1.1) translate(0%, 0%)' },
+                '100%': { transform: 'scale(1.2) translate(-3%, -2%)' },
+              },
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-10px)' },
+              },
+              dash: {
+                to: {
+                  strokeDashoffset: '-1000',
+                }
+              },
+              marquee: {
+                '0%': { transform: 'translateX(0%)' },
+                '100%': { transform: 'translateX(-100%)' },
+              },
+              pulseGlow: {
+                '0%, 100%': { boxShadow: '0 0 0 0 rgba(39, 169, 245, 0.0)' },
+                '50%': { boxShadow: '0 0 20px 0 rgba(39, 169, 245, 0.4)' },
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        scroll-behavior: smooth;
+      }
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+  </head>
+  <body class="bg-white text-gray-800 selection:bg-brand-200 selection:text-brand-950">
+    <div id="root"></div>
+    <script type="module" src="/src/index.tsx"></script>
+  </body>
+</html>
